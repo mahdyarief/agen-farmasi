@@ -5,6 +5,7 @@ Each plan uses `- [ ]` / `- [x]` boxes. A finished plan has an
 
 | Date | Plan | Status | Commits |
 |---|---|---|---|
+| 2026-12-01 | [Agen farmasi](2026-12-01-agen-farmasi.md): alat, profil, dan arm eksperimen untuk anomali pengadaan obat/BMHP | Belum dimulai | - |
 | 2026-11-22 | [Multi-agent claim verification](2026-11-22-multi-agent-claim-verification.md): domain plan for the BPJS claim verification thesis | Not started; depends on the foundation plan | `e7db1c2` (plan) |
 | 2026-11-22 | [Harness foundation capabilities](2026-11-22-harness-foundation-capabilities.md): 14 general capabilities (structured results, agent teams, run log, evidence, review inbox, rule engine, replay, experiment runner, ...) | Not started | `e7db1c2` (plan) |
 | 2026-11-21 | [DSH core parity](2026-11-21-dsh-core-parity.md): make the agent loop behave 1:1 with the DeepSeek Harness core | **Done**, Phase C deferred into the foundation plan | `06b34cb..56bf337`, review fixes `be8d899..7b33c4c` |
